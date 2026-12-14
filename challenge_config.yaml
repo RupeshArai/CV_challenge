@@ -20,7 +20,6 @@ tags:
   - autonomous-driving
   - computer-vision
   - sangrah
-  - india-driving
 
 leaderboard:
   - id: 1
@@ -88,6 +87,22 @@ challenge_phases:
     is_restricted_to_select_one_submission: False
     is_partial_submission_evaluation_enabled: False
     allowed_submission_file_types: ".json"
+  - id: 2
+    name: "Stage-2 Private Evaluation (Reserved)"
+    description: templates/challenge_phase_2_description.html
+    leaderboard_public: False
+    is_public: False
+    is_submission_public: False
+    start_date: 2026-12-07 00:00:00
+    end_date: 2027-01-31 23:59:59
+    test_annotation_file: annotations/test_annotations_testsplit.json
+    codename: test
+    max_submissions_per_day: 3
+    max_submissions_per_month: 3
+    max_submissions: 3
+    is_restricted_to_select_one_submission: False
+    is_partial_submission_evaluation_enabled: False
+    allowed_submission_file_types: ".json"
 
 dataset_splits:
   - id: 1
@@ -106,7 +121,15 @@ challenge_phase_splits:
     is_leaderboard_order_descending: True
     show_execution_time: True
     show_leaderboard_by_latest_submission: False
-  - challenge_phase_id: 1
+  - challenge_phase_id: 2
+    leaderboard_id: 1
+    dataset_split_id: 1
+    visibility: 1
+    leaderboard_decimal_precision: 4
+    is_leaderboard_order_descending: True
+    show_execution_time: False
+    show_leaderboard_by_latest_submission: False
+  - challenge_phase_id: 2
     leaderboard_id: 1
     dataset_split_id: 2
     visibility: 1
