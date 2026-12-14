@@ -135,9 +135,9 @@ jobs:
 
       - name: Set up Python (GitHub-hosted only)
         if: needs.validate-host-config.outputs.requires_self_hosted != 'true'
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: 3.9.21
+          python-version: '3.11'
 
       - name: Prepare Docker environment (Self-hosted only)
         if: needs.validate-host-config.outputs.requires_self_hosted == 'true'
